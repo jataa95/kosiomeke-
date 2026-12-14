@@ -245,5 +245,22 @@
   );
   document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
+  // ------------------------------------------------------------------
+  // Gentle parallax on the hero collage
+  // ------------------------------------------------------------------
+  const layers = document.querySelectorAll("[data-parallax]");
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (layers.length && !still) {
+    let ticking = false;
+    const update = () => {
+      const y = window.scrollY;
+      layers.forEach((el) => el.style.setProperty("--py", (y * parseFloat(el.dataset.parallax)).toFixed(1) + "px"));
+      ticking = false;
+    };
+    window.addEventListener("scroll", () => {
+      if (!ticking) { requestAnimationFrame(update); ticking = true; }
+    }, { passive: true });
+  }
+
   document.getElementById("year").textContent = new Date().getFullYear();
 })();

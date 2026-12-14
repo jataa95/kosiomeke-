@@ -8,7 +8,7 @@
   <meta property="og:title" content="Kosi Omeke — Multidisciplinary Visual Artist" />
   <meta property="og:description" content="Sculpture · Drawing · Mixed Media. Commissions open — ships worldwide." />
   <meta property="og:image" content="images/works/olamma-02.webp" />
-  <meta name="theme-color" content="#efe9e1" />
+  <meta name="theme-color" content="#f8f6f1" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -35,15 +35,18 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <p class="hero__side" aria-hidden="true">Studio of Kosisochukwu Omeke &nbsp;—&nbsp; N°&nbsp;01</p>
+
       <div class="hero__text">
         <p class="eyebrow reveal">Multidisciplinary Visual Artist</p>
         <h1 class="hero__title reveal">
           <span>Form, memory</span>
-          <span><em>&amp; the stories</em></span>
+          <span class="hero__indent"><em class="scribble">&amp; the stories<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M3 15 C 60 4, 120 22, 180 11 S 270 6, 297 14" /></svg></em></span>
           <span>we carry.</span>
         </h1>
         <p class="hero__lead reveal">
-          I'm <strong>Kosisochukwu Omeke</strong> — a sculptor working in wood, coffee, metal and fibreglass.
+          I'm <strong>Kosisochukwu Omeke</strong>, a sculptor working in wood, coffee, metal and fibreglass.
           My figures draw on Igbo language, inherited ideas of beauty and the weight of everyday life.
         </p>
         <div class="hero__actions reveal">
@@ -56,10 +59,23 @@
           <li><span>Shipping</span>Worldwide</li>
         </ul>
       </div>
-      <figure class="hero__art reveal">
-        <img src="images/works/olamma-02.webp" alt="Olamma, a fibreglass bust in profile with scarification and a stretched-ear plug" width="1440" height="1440" fetchpriority="high" />
-        <figcaption><em>Olamma</em>, 2026 — Fibreglass</figcaption>
-      </figure>
+
+      <div class="hero__collage reveal">
+        <figure class="hero__art hero__art--main" data-parallax="-0.05">
+          <img src="images/works/olamma-02.webp" alt="Olamma, a fibreglass bust in profile with scarification and a stretched-ear plug" width="1440" height="1440" fetchpriority="high" />
+          <figcaption><em>Olamma</em>, 2026 · Fibreglass</figcaption>
+        </figure>
+        <figure class="hero__art hero__art--small" data-parallax="0.09">
+          <img src="images/works/adorned-03.webp" alt="Carved wooden female figure stained with coffee, wearing wire hoop earrings and neck rings" width="1440" height="1440" />
+        </figure>
+        <div class="hero__stamp" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs><path id="stampCircle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" /></defs>
+            <text><textPath href="#stampCircle">Commissions open · Ships worldwide · </textPath></text>
+          </svg>
+          <span>✦</span>
+        </div>
+      </div>
     </section>
 
     <!-- MARQUEE -->
